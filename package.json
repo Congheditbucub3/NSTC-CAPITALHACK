@@ -1,0 +1,8 @@
+{
+  "name": "capitalhack-2027-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
