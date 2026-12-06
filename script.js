@@ -47,7 +47,7 @@ function renderTimeline() {
   timelineCounter.textContent = `${twoDigits(activeStage + 1)} / ${twoDigits(eventConfig.schedule.length)}`;
   timelineStage.setAttribute('aria-label', `Stage ${activeStage + 1} of ${eventConfig.schedule.length}: ${stage.title}`);
   timelineStage.classList.remove('is-changing', 'is-finale');
-  timelineStage.innerHTML = `<span class="stage-number">STAGE ${twoDigits(activeStage + 1)}</span><span class="stage-spark" aria-hidden="true">✳</span><h3>${stage.title}</h3><p>${stage.text}</p>${activeStage === eventConfig.schedule.length - 1 ? '<div class="graffiti-pop" aria-label="You did it">YOU<br>BUILT<br><strong>IT!</strong><i>✦</i></div>' : ''}`;
+  timelineStage.innerHTML = `<span class="stage-number">STAGE ${twoDigits(activeStage + 1)}</span><span class="stage-spark" aria-hidden="true">✳</span><h3>${stage.title}</h3><p>${stage.text}</p>${activeStage === eventConfig.schedule.length - 1 ? '<div class="graffiti-pop" aria-label="The dragon says: You built it!">YOU<br>BUILT<br><strong>IT!</strong><i>✦</i></div>' : ''}`;
   requestAnimationFrame(() => timelineStage.classList.add('is-changing', ...(activeStage === eventConfig.schedule.length - 1 ? ['is-finale'] : [])));
   timelineProgress.querySelectorAll('button').forEach((button, index) => {
     const selected = index === activeStage;
@@ -114,7 +114,7 @@ if (window.lottie && !reduceMotion) {
   });
 }
 
-const zoomBoxes = document.querySelectorAll('.info-card, .timeline-experience, .register-panel, .contact-item, .sponsor-slot, .nstc-photo');
+const zoomBoxes = document.querySelectorAll('.info-card, .timeline-experience, .register-panel, .contact-item, .sponsor-slot, .nstc-photo, .about-dragon');
 zoomBoxes.forEach((box) => box.classList.add('zoom-box'));
 if ('IntersectionObserver' in window && !reduceMotion) {
   const zoomObserver = new IntersectionObserver((entries) => {

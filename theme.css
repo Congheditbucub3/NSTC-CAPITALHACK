@@ -233,15 +233,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--warm); outline-
 }
 .hero-sticker small { margin-top: 7px; font: 700 9px/1 "Clash Display", sans-serif; letter-spacing: .08em; }
 .nstc-chip { display: none; }
-.scroll-cue { display: flex; align-items: center; gap: 7px; width: fit-content; margin-top: 24px; color: var(--red); font: 700 13px "Clash Display", sans-serif; }
-.scroll-lottie { width: 37px; height: 42px; }
-.scroll-lottie::before { content: "↓"; display: grid; height: 100%; place-items: center; color: var(--red); font-size: 23px; }
-.scroll-lottie.has-lottie::before { display: none; }
 .attention-animation { position: absolute; z-index: 2; top: -22px; width: 60px; height: 60px; pointer-events: none; }
 .attention-animation::before { content: "✳"; display: grid; width: 100%; height: 100%; place-items: center; color: var(--red); font-size: 28px; }
 .attention-animation.has-lottie::before { display: none; }
-.attention-left { left: 14px; }
-.attention-right { right: 14px; }
 .attention-animation svg { width: 100%; height: 100%; }
 .menu-food-icon { display: block; width: 28px; height: 28px; }
 .key-icon { display: block; width: 28px; height: 28px; filter: brightness(0) saturate(100%) invert(75%) sepia(47%) saturate(1171%) hue-rotate(315deg) brightness(102%) contrast(101%); }
@@ -269,8 +263,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--warm); outline-
   .hero-sticker { width: 91px; height: 91px; top: -20px; right: -18px; padding: 10px; font-size: 19px; }
   .hero-sticker small { font-size: 7px; }
   .attention-animation { width: 45px; height: 45px; top: -17px; }
-  .attention-left { left: 6px; }
-  .attention-right { right: 6px; }
   #about .section-kicker { font-size: 21px; }
 }
 
@@ -402,4 +394,243 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--warm); outline-
   .nstc-photo:nth-child(2) { --photo-left: 20%; }
   .nstc-photo:nth-child(3) { --photo-left: 40%; }
   .nstc-photo:nth-child(4) { --photo-left: 60%; }
+}
+
+/* CapitalHack requested updates: hero map, compact card headings, dragon and FAQ. */
+.hero-visual {
+  display: block;
+  min-height: 680px;
+}
+.hero-mark-card {
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+}
+.hero-map-card {
+  position: absolute;
+  z-index: 1;
+  top: 420px;
+  left: 50%;
+  width: min(480px, 100%);
+  height: 248px;
+  padding: 7px;
+  overflow: hidden;
+  transform: translateX(-50%);
+  border: 2px solid var(--burnt);
+  border-radius: 25px;
+  background: var(--cream);
+  box-shadow: 0 18px 38px rgba(79, 39, 29, .2);
+}
+.hero-map-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 17px;
+}
+.hero-map-card a {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  padding: 10px 14px;
+  border: 2px solid var(--cream);
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font: 700 12px "Clash Display", sans-serif;
+  box-shadow: 0 7px 18px rgba(30, 20, 20, .23);
+}
+.card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+.card-heading .card-icon {
+  flex: 0 0 48px;
+  margin: 0;
+}
+.info-card > .card-heading h3 {
+  margin: 2px 0 0;
+}
+.question-mascot {
+  width: clamp(160px, 20vw, 215px);
+}
+.about-dragon {
+  display: block;
+  width: clamp(210px, 27vw, 270px);
+  height: 178px;
+  margin: -8px -18px -10px auto;
+  object-fit: contain;
+  object-position: right center;
+  filter: drop-shadow(0 12px 12px rgba(44, 28, 26, .24));
+  opacity: .22;
+  transform: translateY(18px) scale(.82);
+  transition: opacity .65s ease, transform .72s cubic-bezier(.18, .8, .22, 1);
+}
+.about-dragon.zoom-box.in-view {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.faq-section { background: var(--cream); }
+.faq-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.faq-item {
+  align-self: start;
+  padding: 22px 24px;
+  border: 2px solid rgba(197, 75, 43, .42);
+  border-radius: 22px;
+  background: var(--sky);
+  box-shadow: 0 12px 30px rgba(79, 39, 29, .08);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.faq-item:hover, .faq-item[open] {
+  transform: translateY(-3px);
+  border-color: var(--red);
+  box-shadow: 0 17px 34px rgba(197, 75, 43, .16);
+}
+.faq-item summary {
+  position: relative;
+  padding-right: 28px;
+  color: var(--ink);
+  cursor: pointer;
+  font: 700 17px/1.4 "Clash Display", sans-serif;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  position: absolute;
+  top: -2px;
+  right: 0;
+  color: var(--red);
+  content: "+";
+  font-size: 24px;
+  line-height: 1;
+}
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p {
+  margin: 15px 0 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+@media (max-width: 900px) {
+  .hero-visual { min-height: 680px; }
+}
+@media (max-width: 680px) {
+  .hero-visual { min-height: 560px; }
+  .hero-map-card { top: 354px; width: min(100%, 390px); height: 198px; }
+  .hero-map-card a { right: 13px; bottom: 13px; font-size: 11px; }
+  .card-heading { gap: 12px; margin-bottom: 23px; }
+  .card-heading .card-icon { flex-basis: 44px; width: 44px; height: 44px; }
+  .info-card > .card-heading h3 { font-size: 23px; }
+  .question-mascot { width: 150px; }
+  .about-dragon { width: min(230px, 72vw); height: 155px; margin-right: -10px; }
+  .faq-list { grid-template-columns: 1fr; gap: 11px; }
+  .faq-item { padding: 19px 20px; border-radius: 18px; }
+  .faq-item summary { font-size: 16px; }
+}
+
+/* Latest CapitalHack feedback: countdown, map spacing, animation placement and text contrast. */
+.hero-visual {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 88px;
+  padding: 28px 0 8px;
+}
+.hero-mark-card { flex: 0 0 auto; margin: 0 auto; }
+.hero-map-card {
+  position: relative;
+  top: auto;
+  left: auto;
+  flex: 0 0 auto;
+  margin: 0 auto;
+  transform: none;
+}
+.hero-sticker { top: -27px; right: auto; left: -27px; }
+.countdown {
+  position: relative;
+  width: 100%;
+  padding: 14px 12px 10px;
+  overflow: visible;
+  transform: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.countdown-units { position: relative; z-index: 1; margin-top: 10px; }
+.countdown-unit { position: relative; z-index: 1; }
+.countdown-logo {
+  position: absolute;
+  z-index: 2;
+  top: 48%;
+  left: 50%;
+  width: 132px;
+  height: 110px;
+  object-fit: contain;
+  opacity: .19;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+.countdown-date { position: relative; z-index: 3; display: block; text-align: center; }
+.card-attention { top: 15px; right: 15px; left: auto; width: 54px; height: 54px; }
+.rules-card .card-attention { top: 15px; right: 15px; }
+.about-card > p { color: var(--ink); font-size: 14px; font-weight: 500; }
+.about-card > p strong { color: var(--ink); }
+#faq .section-heading h2 { color: var(--ink); }
+#faq .section-heading h2 span { color: var(--red); }
+#faq .section-intro, .faq-item p { color: var(--ink); font-weight: 500; }
+.graffiti-pop::before, .graffiti-pop::after {
+  position: absolute;
+  right: 13px;
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 5px solid transparent;
+  transform: rotate(-12deg);
+}
+.graffiti-pop::before { bottom: -21px; border-top: 22px solid var(--ink); }
+.graffiti-pop::after { right: 16px; bottom: -14px; border-top: 16px solid var(--red); }
+@media (max-width: 680px) {
+  .hero-visual { gap: 58px; padding: 23px 0 6px; }
+  .hero-mark-card { width: min(100%, 390px); }
+  .hero-map-card { width: min(100%, 390px); height: 198px; }
+  .hero-sticker { top: -17px; right: auto; left: -15px; width: 91px; height: 91px; }
+  .countdown-logo { width: 102px; height: 88px; }
+  .card-attention { top: 13px; right: 13px; width: 45px; height: 45px; }
+}
+
+/* Countdown box and logo sizing refinement. */
+.hero-mark-card .capitalhack-logo {
+  width: min(100%, 170px);
+  height: 142px;
+  margin: 0 auto 5px;
+}
+.countdown {
+  padding: 14px 12px 10px;
+  border: 2px solid var(--red);
+  border-radius: 22px;
+  background: var(--cream);
+}
+.countdown-unit {
+  border: 2px solid var(--red);
+  background: var(--cream);
+}
+.countdown-logo { width: 66px; height: 55px; }
+@media (max-width: 680px) {
+  .hero-mark-card .capitalhack-logo { width: min(100%, 170px); height: 105px; }
+  .countdown { padding: 12px 9px 9px; border-radius: 18px; }
+  .countdown-unit { border-width: 2px; }
+  .countdown-logo { width: 51px; height: 44px; }
 }
