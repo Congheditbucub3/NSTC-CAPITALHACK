@@ -28,6 +28,7 @@
 
         <nav class="desktop-nav" aria-label="Primary navigation">
           <a href="#about">About</a>
+          <a href="#prizes">Prizes</a>
           <a href="#rules">Rules</a>
           <a href="#schedule">Schedule</a>
           <a href="#faq">FAQ</a>
@@ -42,7 +43,7 @@
           </button>
         </div>
         <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
-          <a href="#about">About</a><a href="#rules">Rules</a><a href="#schedule">Schedule</a><a href="#faq">FAQ</a><a href="#sponsors">Sponsors</a><a href="#contact">Contact</a>
+          <a href="#about">About</a><a href="#prizes">Prizes</a><a href="#rules">Rules</a><a href="#schedule">Schedule</a><a href="#faq">FAQ</a><a href="#sponsors">Sponsors</a><a href="#contact">Contact</a>
           <a class="button button-orange" href="#register" data-registration>Register Now <span aria-hidden="true">↗</span></a>
         </div>
       </header>
@@ -67,28 +68,69 @@
               <div class="countdown" aria-label="Countdown to CapitalHack 2027">
                 <img class="countdown-logo" src="assets/capitalhack-logo.png" alt="" aria-hidden="true" />
                 <div class="countdown-units" id="countdown"></div>
-                <p class="countdown-date">16 JAN 2027 · 07:00</p>
+                <p class="countdown-date">09 JAN 2027 · 07:00</p>
               </div>
               <div class="hero-sticker">100%<small>FREE ENTRY</small></div>
             </div>
           </div>
         </section>
 
-        <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>TECHNOLOGY · AI · ROBOTICS · JANUARY 16, 2027</span><i>✦</i><span>HANOI · NGUYEN SIEU SCHOOL · 07:00–18:00</span><i>✦</i><span>TECHNOLOGY · AI · ROBOTICS · JANUARY 16, 2027</span><i>✦</i><span>HANOI · NGUYEN SIEU SCHOOL · 07:00–18:00</span><i>✦</i></div></div>
+        <section class="section prizes-section" id="prizes">
+          <div class="section-wrap">
+            <div class="section-heading">
+              <div><p class="section-kicker">OPEN A BOX · FIND YOUR PRIZE</p><h2>PRIZES</h2></div>
+            </div>
+            <div class="prize-stage" aria-label="Interactive CapitalHack prize boxes">
+              <div class="winner-podium" aria-label="Winners podium">
+                <div class="podium-place podium-second">
+                  <button class="prize-box prize-second" type="button" data-prize-toggle aria-expanded="false" aria-controls="prize-second-reveal">
+                    <span class="prize-rank">2ND PLACE</span>
+                    <span class="prize-mystery"><span class="prize-gift" aria-hidden="true"><span>?</span></span><span class="prize-open-label">CLICK TO REVEAL</span></span>
+                    <span class="prize-reveal" id="prize-second-reveal" aria-hidden="true"><img src="assets/prize-silver-medal.png" alt="Silver medal" /><strong>SILVER MEDAL</strong><span class="prize-amount">+ 1 000 000 VND</span></span>
+                  </button>
+                  <div class="podium-base" aria-hidden="true"><span>2</span></div>
+                </div>
+                <div class="podium-place podium-first">
+                  <button class="prize-box prize-first" type="button" data-prize-toggle aria-expanded="false" aria-controls="prize-first-reveal">
+                    <span class="prize-rank">1ST PLACE</span>
+                    <span class="prize-mystery"><span class="prize-gift" aria-hidden="true"><span>?</span></span><span class="prize-open-label">CLICK TO REVEAL</span></span>
+                    <span class="prize-reveal" id="prize-first-reveal" aria-hidden="true"><img src="assets/prize-gold-medal.png" alt="Gold medal" /><strong>GOLD MEDAL</strong><span class="prize-amount">+ 2 000 000 VND</span></span>
+                  </button>
+                  <div class="podium-base" aria-hidden="true"><span>1</span></div>
+                </div>
+                <div class="podium-place podium-third">
+                  <button class="prize-box prize-third" type="button" data-prize-toggle aria-expanded="false" aria-controls="prize-third-reveal">
+                    <span class="prize-rank">3RD PLACE</span>
+                    <span class="prize-mystery"><span class="prize-gift" aria-hidden="true"><span>?</span></span><span class="prize-open-label">CLICK TO REVEAL</span></span>
+                    <span class="prize-reveal" id="prize-third-reveal" aria-hidden="true"><img src="assets/prize-bronze-medal.png" alt="Bronze medal" /><strong>BRONZE MEDAL</strong><span class="prize-amount">+ 500 000 VND</span></span>
+                  </button>
+                  <div class="podium-base" aria-hidden="true"><span>3</span></div>
+                </div>
+              </div>
+              <button class="prize-box prize-choice" type="button" data-prize-toggle aria-expanded="false" aria-controls="prize-choice-reveal">
+                <span class="prize-rank">SPECIAL AWARD</span>
+                <span class="prize-mystery"><span class="prize-gift" aria-hidden="true"><span>?</span></span><span class="prize-open-label">CLICK TO REVEAL</span></span>
+                <span class="prize-reveal" id="prize-choice-reveal" aria-hidden="true"><img src="assets/prize-people-choice.png" alt="People's choice award emblem" /><strong>BEST PARTICIPANT<br />CHOICE AWARD</strong></span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>TECHNOLOGY · AI · ROBOTICS · JANUARY 9, 2027</span><i>✦</i><span>HANOI · NGUYEN SIEU SCHOOL · 07:00–19:00</span><i>✦</i><span>TECHNOLOGY · AI · ROBOTICS · JANUARY 9, 2027</span><i>✦</i><span>HANOI · NGUYEN SIEU SCHOOL · 07:00–19:00</span><i>✦</i></div></div>
 
         <section class="section-wrap section" id="about">
           <div class="section-heading"><div><p class="section-kicker">01 / THE WHY</p><h2>Technology starts<br /><span>with a question.</span></h2></div><p class="section-intro">A friendly, focused space for students to take an idea out of their notes app and give it a first real shape.</p></div>
           <div class="about-grid">
             <article class="info-card about-card"><div class="attention-animation card-attention" data-lottie="assets/attention-01.json" aria-hidden="true"></div><div class="card-heading"><div class="card-icon orange-icon"><img class="menu-food-icon" src="assets/menu-food.svg" alt="" /></div><h3>About CapitalHack<br /><span>&amp; NSTC</span></h3></div><div class="nstc-album" role="group" aria-label="Nguyen Sieu Technology Club photo album"><img class="nstc-photo" src="assets/nstc-team-1.jpg" alt="NSTC students together at a club gathering" /><img class="nstc-photo" src="assets/nstc-team-2.jpg" alt="Students taking part in an NSTC classroom activity" /><img class="nstc-photo" src="assets/nstc-team-3.jpg" alt="Nguyen Sieu students collaborating during an NSTC session" /><img class="nstc-photo" src="assets/nstc-team-4.jpg" alt="NSTC students sharing ideas in a classroom" /></div><p><strong>Nguyen Sieu Technology Club (NSTC)</strong> is a student-founded community for people curious about technology, programming, Artificial Intelligence and Robotics.</p><p>NSTC makes room to learn by doing: experiment, sharpen problem-solving skills and turn tech ideas into practical solutions.</p><p><strong>CapitalHack 2027</strong> is our first hackathon — a stage to test your abilities, develop a bold idea and build something useful in one energising day.</p><img class="about-dragon" src="assets/strglling-dragon.png" alt="CapitalHack dragon working at a laptop" loading="lazy" /><div class="card-footer"><span>STUDENT-LED</span><span>HANDS-ON</span><span>OPEN MINDS</span></div></article>
-            <article class="info-card rules-card" id="rules"><div class="attention-animation card-attention" data-lottie="assets/attention-06.json" aria-hidden="true"></div><div class="card-heading"><div class="card-icon blue-icon"><img class="key-icon" src="assets/key-skeleton.svg" alt="" /></div><h3>Competition rules<br /><span>&amp; key details</span></h3></div><div class="rule-list"><div><span>Eligibility</span><strong>Students aged 13–18</strong></div><div><span>Team size</span><strong>Individual or up to 04 members</strong></div><div><span>Divisions</span><strong>Lower Secondary (THCS)<br />Upper Secondary (THPT)</strong></div><div><span>What you get</span><strong>Lunch · Pitching · Awards · New friends</strong></div></div><p class="rules-footnote">Registration details will be announced through NSTC's official channels.</p><img class="question-mascot" src="assets/questionable.png" alt="Curious CapitalHack dragon mascot" /></article>
+            <article class="info-card rules-card" id="rules"><div class="attention-animation card-attention" data-lottie="assets/attention-06.json" aria-hidden="true"></div><div class="card-heading"><div class="card-icon blue-icon"><img class="key-icon" src="assets/key-skeleton.svg" alt="" /></div><h3>Competition rules<br /><span>&amp; key details</span></h3></div><div class="rule-list"><div><span>Eligibility</span><strong>Students aged 11–18</strong></div><div><span>Team size</span><strong>Individual or up to 04 members</strong></div><div><span>Divisions</span><strong>Lower Secondary (THCS)<br />Upper Secondary (THPT)</strong></div><div><span>What you get</span><strong>Lunch · Pitching · Awards · New friends</strong></div></div><p class="rules-footnote">Registration details will be announced through NSTC's official channels.</p><img class="question-mascot" src="assets/questionable.png" alt="Curious CapitalHack dragon mascot" /></article>
           </div>
         </section>
 
-        <section class="section schedule-section" id="schedule"><div class="section-wrap"><div class="section-heading schedule-heading"><div><p class="section-kicker">02 / THE FLOW</p><h2>One day.<br /><span>Six moments.</span></h2></div><div class="schedule-meta"><strong>JAN 16, 2027</strong><span>07:00 – 18:00</span><span>BUILDING T · 2ND FLOOR</span></div></div><div class="timeline-experience"><div class="timeline-toolbar"><span class="timeline-counter" id="timeline-counter" aria-live="polite">01 / 06</span><div class="timeline-controls"><button class="timeline-arrow" id="timeline-prev" type="button" aria-label="Previous schedule stage">←</button><button class="timeline-arrow" id="timeline-next" type="button" aria-label="Next schedule stage">→</button></div></div><div class="timeline-progress" id="timeline-progress" aria-label="Choose a schedule stage"></div><article class="timeline-stage" id="timeline-stage" aria-live="polite"></article><img class="exciting-mascot" src="assets/exciting.png" alt="Excited CapitalHack dragon mascot" /></div></div></section>
+        <section class="section schedule-section" id="schedule"><div class="section-wrap"><div class="section-heading schedule-heading"><div><p class="section-kicker">02 / THE FLOW</p><h2>One day.<br /><span>Six moments.</span></h2></div><div class="schedule-meta"><strong>JAN 9, 2027</strong><span>7:00 AM – 7:00 PM</span><span>BUILDING T · 2ND FLOOR</span></div></div><div class="timeline-experience"><div class="timeline-toolbar"><span class="timeline-counter" id="timeline-counter" aria-live="polite">01 / 06</span><div class="timeline-controls"><button class="timeline-arrow" id="timeline-prev" type="button" aria-label="Previous schedule stage">←</button><button class="timeline-arrow" id="timeline-next" type="button" aria-label="Next schedule stage">→</button></div></div><div class="timeline-progress" id="timeline-progress" aria-label="Choose a schedule stage"></div><article class="timeline-stage" id="timeline-stage" aria-live="polite"></article><img class="exciting-mascot" src="assets/exciting.png" alt="Excited CapitalHack dragon mascot" /></div></div></section>
 
         <section class="section faq-section" id="faq"><div class="section-wrap"><div class="section-heading"><div><p class="section-kicker">QUICK ANSWERS</p><h2>Frequently asked<br /><span>questions.</span></h2></div><p class="section-intro">A few helpful details before you join CapitalHack 2027.</p></div><div class="faq-list">
           <details class="faq-item"><summary>What if I've never been to a hackathon before?</summary><p>No problem at all! Beginners are completely welcome. A hackathon is a great place to learn, collaborate, and build something new—and with 100% AI tool usage allowed, you can quickly turn your ideas into a working prototype even on your first try.</p></details>
-          <details class="faq-item"><summary>Who can participate?</summary><p>This competition is exclusively open to students aged 13–18. Eligible participants include current students and alumni of Nguyen Sieu School, plus students from secondary and high schools in Hanoi and neighboring areas. Participants compete in the THCS or THPT division according to their school level.</p></details>
+          <details class="faq-item"><summary>Who can participate?</summary><p>This competition is exclusively open to students aged 11–18. Eligible participants include current students and alumni of Nguyen Sieu School, plus students from secondary and high schools in Hanoi and neighboring areas. Participants compete in the THCS or THPT division according to their school level.</p></details>
           <details class="faq-item"><summary>How much does it cost to attend?</summary><p>It is 100% free! There is no registration or participation fee.</p></details>
           <details class="faq-item"><summary>What if I can't code?</summary><p>You don't need prior coding experience to participate. You are 100% allowed to use AI tools to help generate code, design interfaces, and build your project. Plus, teams always need people for ideation, UI/UX design, research, and pitching!</p></details>
           <details class="faq-item"><summary>How many people can there be in a team?</summary><p>Teams can consist of 1 to 4 members.</p></details>
@@ -103,7 +145,7 @@
         <section class="section contact-section" id="contact"><div class="section-wrap contact-panel"><div class="contact-main"><p class="section-kicker">05 / SAY HELLO</p><h2>SUPPORT<br /><span>US!</span></h2><p>Questions about registration, partnerships or the event day? The CapitalHack Organizing Committee is here to help.</p><a class="email-link" href="mailto:nguyensieutechnologyclub.nstc@gmail.com">nguyensieutechnologyclub.nstc@gmail.com <span aria-hidden="true">↗</span></a></div><div class="contact-details"><div class="contact-item"><small>ORGANIZING COMMITTEE</small><strong>Nguyen Sieu Technology Club (NSTC)</strong></div><div class="contact-item"><small>HEAD OF ORGANIZING COMMITTEE</small><strong class="contact-highlight">Vũ Đức Trí</strong><a class="phone-link" href="tel:0866869420">0866869420</a></div><div class="contact-item"><small>DEPUTY HEADS</small><strong>Nguyễn Bảo Hân <a class="phone-link" href="tel:0981119111">0981119111</a></strong><strong>Mai Quốc Huy <a class="phone-link" href="tel:0942755656">0942755656</a></strong></div><div class="contact-item"><small>VENUE</small><strong>2nd Floor, Building T<br />Nguyen Sieu Lower &amp; Upper Secondary School, Hanoi</strong></div></div></div></section>
       </main>
 
-      <footer class="site-footer"><div class="section-wrap footer-inner"><div class="footer-links"><a href="#about">About</a><a href="#rules">Rules</a><a href="#schedule">Schedule</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div></div><div class="section-wrap footer-bottom"><span>© 2027 CapitalHack Hackathon Nguyen Sieu</span><span>Hanoi, Vietnam · Jan 16</span></div></footer>
+      <footer class="site-footer"><div class="section-wrap footer-inner"><div class="footer-links"><a href="#about">About</a><a href="#prizes">Prizes</a><a href="#rules">Rules</a><a href="#schedule">Schedule</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div></div><div class="section-wrap footer-bottom"><span>© 2027 CapitalHack Hackathon Nguyen Sieu</span><span>Hanoi, Vietnam · Jan 9</span></div></footer>
     </div>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
     <script defer src="script.js"></script>

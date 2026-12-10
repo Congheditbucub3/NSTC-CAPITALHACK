@@ -1,5 +1,5 @@
 const eventConfig = {
-  eventStart: '2027-01-16T07:00:00+07:00',
+  eventStart: '2027-01-09T07:00:00+07:00',
   registrationUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSfglBKJW3IXBeExrfIYt5uI-sfTzuSiyWMtEgE1HJI4EshOpQ/formResponse',
   sponsorshipDeckUrl: '',
   schedule: [
@@ -76,6 +76,14 @@ nextButton.addEventListener('click', () => {
   if (activeStage < eventConfig.schedule.length - 1) { activeStage += 1; renderTimeline(); }
 });
 renderTimeline();
+
+document.querySelectorAll('[data-prize-toggle]').forEach((box) => {
+  box.addEventListener('click', () => {
+    const isRevealed = box.classList.toggle('revealed');
+    box.setAttribute('aria-expanded', String(isRevealed));
+    box.querySelector('.prize-reveal').setAttribute('aria-hidden', String(!isRevealed));
+  });
+});
 
 const sponsorGrid = document.querySelector('#sponsor-grid');
 eventConfig.sponsorSlots.forEach((label) => {
